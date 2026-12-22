@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ed1e79">
+  <meta name="description" content="Айда — туристическая карта Набережных Челнов. Места, национальная кухня и прогулки в одном приложении.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Айда — карта Набережных Челнов</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./vendor/mapbox-gl.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./vendor/mapbox-gl.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#place-list">К списку мест</a>
+  <main class="map-app">
+    <div id="map" aria-label="Карта туристических мест Набережных Челнов"></div>
+    <div id="map-unavailable" class="map-unavailable" hidden><strong>Исследуйте город через список</strong><p>Подложка карты зависит от сети и WebGL. Места и карточки доступны отдельно.</p></div>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Айда — главная"><img src="./assets/favicon.svg" alt="" width="40" height="40"><span>айда<span class="brand-dot">.</span></span></a>
+      <div class="location-label">Набережные Челны<span>Город, в который хочется вернуться</span></div>
+      <button id="install-button" class="button button-quiet install-button" type="button">На экран телефона</button>
+      <button id="help-button" class="icon-button" type="button" aria-label="О приложении и установке">?</button>
+    </header>
+    <section class="explorer" aria-label="Поиск и выбор мест">
+      <div class="explorer-heading"><span class="eyebrow">ПОЗНАКОМЬТЕСЬ С ГОРОДОМ</span><h1>Куда отправимся?</h1></div>
+      <div class="search-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" placeholder="Место, улица или настроение" aria-label="Поиск мест"><button id="clear-search" class="icon-button" type="button" aria-label="Очистить поиск" hidden>×</button></div>
+      <nav class="mode-row" aria-label="Режим исследования"><button id="mode-all" class="mode-button active" type="button" aria-pressed="true">Все места</button><button id="mode-food" class="mode-button" type="button" aria-pressed="false">Поесть</button><button id="mode-favorites" class="mode-button" type="button" aria-pressed="false">Избранное <span id="favorite-count">0</span></button></nav>
+      <div class="explorer-tools"><button id="category-button" class="button button-quiet" type="button" aria-expanded="false" aria-controls="category-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M6 12h12M9 18h6"/></svg>Категории <span id="category-count"></span></button><button id="list-button" class="button button-quiet list-button" type="button" aria-expanded="false" aria-controls="results">Список мест</button><button id="reset-button" class="text-button" type="button">Сбросить</button></div>
+      <section id="results" class="results" aria-label="Результаты поиска"><div class="results-heading"><h2 id="results-count">Загружаем места…</h2><span>выберите на карте или в списке</span></div><div id="place-list" class="place-list" tabindex="-1"></div></section>
+      <div class="explorer-footer"><span class="status-dot"></span><span id="data-status">Данные исходного проекта «Айда»</span><span class="experimental-tag">PWA · эксперимент</span></div>
+    </section>
+    <section id="category-panel" class="category-panel panel" aria-label="Категории мест" hidden><div class="panel-heading"><h2>Что показать на карте</h2><button id="category-close" class="icon-button" type="button" aria-label="Закрыть категории">×</button></div><p class="panel-hint">Карта и список используют один набор мест.</p><div class="category-actions"><button id="categories-all" class="text-button" type="button">Выбрать всё</button><button id="categories-none" class="text-button" type="button">Снять всё</button></div><div id="category-groups"></div><p class="panel-footnote">Национальные парки — слой подложки. Локальные карточки и границы для них ещё не добавлены.</p><button id="categories-done" class="button button-primary" type="button">Показать места</button></section>
+    <aside id="place-sheet" class="place-sheet" data-state="compact" aria-labelledby="sheet-title" hidden>
+      <button id="sheet-handle" class="sheet-handle" type="button" aria-label="Развернуть карточку"><span></span></button>
+      <div class="sheet-heading"><img id="sheet-icon" class="sheet-icon" alt="" width="40" height="40"><div class="sheet-title-block"><div id="sheet-category" class="eyebrow"></div><h2 id="sheet-title"></h2><p id="sheet-subtitle"></p></div><button id="sheet-close" class="icon-button" type="button" aria-label="Закрыть карточку">×</button></div>
+      <div class="sheet-controls"><button id="sheet-favorite" class="button button-quiet" type="button" aria-pressed="false">В избранное</button><button id="sheet-expand" class="button button-primary" type="button">Подробнее</button><button id="sheet-collapse" class="icon-button" type="button" aria-label="Свернуть карточку">⌄</button></div>
+      <div id="sheet-content" class="sheet-content"></div>
+    </aside>
+    <div class="map-tools"><button id="overview-button" class="map-tool" type="button" aria-label="Обзор города" title="Обзор города"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button><button id="locate-button" class="map-tool" type="button" aria-label="Моё местоположение" title="Моё местоположение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m20 4-6 16-3-7-7-3Z"/></svg></button></div>
+    <div id="network-status" class="network-status" role="status" hidden></div>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <div id="update-banner" class="update-banner" hidden><span>Доступна новая версия «Айда»</span><button id="update-button" class="text-button" type="button">Обновить</button><button id="update-dismiss" class="icon-button" type="button" aria-label="Позже">×</button></div>
+  </main>
+  <dialog id="help-dialog" class="help-dialog" aria-labelledby="help-title"><form method="dialog"><button class="icon-button dialog-close" aria-label="Закрыть справку">×</button></form><img class="help-logo" src="./assets/icon-192.png" alt="" width="64" height="64"><div class="eyebrow">ВАШ КАРМАННЫЙ ПУТЕВОДИТЕЛЬ</div><h2 id="help-title">Айда, исследовать город.</h2><p>Экспериментальная PWA-версия карты Набережных Челнов. Установите её как иконку — карта откроется в отдельном окне.</p><h3>iPhone и iPad</h3><p>Откройте приложение отдельной вкладкой в Safari. Нажмите «Поделиться», затем «На экран Домой».</p><h3>Android</h3><p>Откройте приложение в Chrome. Выберите «Установить приложение» в меню браузера или воспользуйтесь кнопкой установки, если браузер её предлагает.</p><h3>Без интернета</h3><p>После первого успешного открытия сохраняются оболочка и данные мест. Поиск, карточки и избранное работают локально. Уличная подложка Mapbox и внешние фото требуют сети; загрузка карты региона офлайн не реализована.</p><p class="panel-footnote">Preview может быть встроен в окно Manus. Для установки откройте приложение отдельной вкладкой. Данные — из исходного проекта, не проверены на актуальность. Геолокация включается только по нажатию.</p><a class="button button-quiet" href="https://aydanch.tilda.ws/" target="_blank" rel="noopener noreferrer">Исходный сайт «Айда» ↗</a></dialog>
+  <noscript><div class="no-script">Для интерактивной карты нужен JavaScript. <a href="https://aydanch.tilda.ws/">Перейти на исходный сайт</a></div></noscript>
+</body>
+</html>

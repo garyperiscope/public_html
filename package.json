@@ -1,0 +1,12 @@
+{
+  "name": "ayda-chelny-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Айда — карта Набережных Челнов, статическая PWA без сборочных зависимостей",
+  "scripts": {
+    "dev": "node tools/server.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

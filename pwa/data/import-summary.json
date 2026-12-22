@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "geo/interestingplaces.geojson": 103,
+    "geo/foodnation.geojson": 63,
+    "geo/parks.geojson": 45,
+    "geo/hostdolp.geojson": 53,
+    "index.html#newPoints": 3
+  },
+  "inputRecords": 267,
+  "canonicalRecords": 261,
+  "categoryCounts": {
+    "interestingplaces": 6,
+    "theatre": 8,
+    "monuments": 37,
+    "mosque": 14,
+    "church": 19,
+    "viewpoints": 1,
+    "murals": 1,
+    "nationparks": 0,
+    "parks": 45,
+    "embankment": 1,
+    "hostdolp": 27,
+    "infos": 1,
+    "foodnation": 63,
+    "amusements": 20,
+    "cinemas": 3,
+    "dolphins": 1,
+    "beach": 7,
+    "micros": 3,
+    "transport": 3,
+    "other": 1
+  },
+  "geometryCounts": {
+    "Point": 216,
+    "Polygon": 45
+  },
+  "anchorPoints": 261,
+  "invalidGeometryRecords": 5,
+  "mergedDuplicateDecisions": 1,
+  "unnamedRecords": 28,
+  "reviewRecords": 59,
+  "reviewKindCounts": {
+    "access": 1,
+    "field_quality": 16,
+    "image": 8,
+    "invalid_geometry": 5,
+    "merged_duplicate": 1,
+    "unnamed": 28
+  },
+  "identityPolicy": "Persisted IDs; match provenance snapshot/OSM/XID/source identifier; never names or feature indexes. Unmatched candidates are quarantined.",
+  "limitations": [
+    "Импорт только из четырёх локальных GeoJSON и трёх точек исходного HTML; актуальность, часы работы и доступность объектов не проверены внешними источниками.",
+    "37 исходных historic включают городские скульптуры и военную технику; категория имеет широкое название «Памятники и городское искусство».",
+    "45 полигонов parks включают парки, сады, лесные и рекреационные участки; наличие в исходном слое не подтверждает общедоступность. 28 объектов не имеют исходного названия.",
+    "Национальные парки представлены только слоями подложки national-park и national-park_tint-band; локальные карточки не созданы.",
+    "Якорь полигона — вычисленная внутренняя точка для карточки, не вход. Проверяются координаты и замкнутость колец, но не полная топология/самопересечения.",
+    "Шесть HTTP-изображений не включены в images; HTTPS-доступность не предположена. Все внешние изображения могут быть недоступны и не проверялись.",
+    "Поле картинки Чишмы содержит текст и исключено. Локальное фото gorplaj.jpg указано у ресторана «МюнхеН»; связь сомнительна, фото исключено и записано на проверку.",
+    "Числовое поле rate OpenTripMap сохранено в provenance, но не принято за пользовательский рейтинг. rating получен только из явных полей Рейтинг/rating; исходные нулевые значения сохранены.",
+    "Описания с «1» очищены; URL/телефон, ошибочно записанные как описание, перенесены в подходящее поле, где это однозначно. Неподтверждённый домен без протокола не превращён автоматически в website.",
+    "При повторном импорте несопоставленные новые объекты попадают в review без нового ID, несопоставленные старые сохраняются. --accept-new явно разрешает добавление новых объектов после проверки."
+  ]
+}

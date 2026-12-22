@@ -1,0 +1,4019 @@
+[
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/07/08/81/69_big.jpg",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 3,
+        "snapshotHash": "f636a7f578aa4b7f6ba0922df3fa2720065b77f750c0554720ff875399dc641b",
+        "snapshot": {
+          "properties": {
+            "name": "Туфан",
+            "Картинка": "http://photos.wikimapia.org/p/00/07/08/81/69_big.jpg",
+            "kinds": "religion, mosques, interesting_places",
+            "main_kind": "mosque",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "Приход-мечеть Туфан является одним из таких мест, где сама обстановка помогает погрузиться в себя. Сюда обычно приходят послушать, как служители читают религиозные тексты, молитвы или рассказы о жизни мудрых людей. Здесь соблюдают определённые правила касательно внешнего вида тех, кто находится внутри здания. Местные священнослужители всегда могут дать совет и наставить на путь истинный тех, кому необходимо поговорить с мудрым человеком."
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4134369,
+              55.7363777
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "resolved",
+    "reason": "URL из поля описания не показан как текст; сохранён в исходном снимке и подходящем поле.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 22,
+        "snapshotHash": "4d6247fe55e979ba34dac4ada9795a17ee0f83384aade7b65c765934d61fb0bd",
+        "snapshot": {
+          "properties": {
+            "name": "Ключ",
+            "Картинка": "https://bileton.ru/uploads/large/7499ceb1e828c0c19dc0b604c5187e7d.jpg",
+            "kinds": "cultural, theatres_and_entertainments, interesting_places, other_theatres",
+            "main_kind": "theatre",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "https://bileton.ru/uploads/large/7499ceb1e828c0c19dc0b604c5187e7d.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4250298,
+              55.7413826
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/06/64/97/80_big.jpg",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 24,
+        "snapshotHash": "890e18ac8e29c35de29ef9aeb8520d12a2e7cc2d8eec381175c1e61eebe1f072",
+        "snapshot": {
+          "properties": {
+            "name": "Древо жизни",
+            "Картинка": "http://photos.wikimapia.org/p/00/06/64/97/80_big.jpg",
+            "kinds": "cultural, urban_environment, interesting_places, sculptures",
+            "main_kind": "historic",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "Цель мероприятия — познакомить зрителей с художественным наследием скульптора И. М. Ханова, монументальными композициями, которые он создавал в течение десяти лет (1981–1991 гг.). \n\nМесто проведения: бульвар Энтузиастов. \n\nВ рамках экскурсии показывают комплекс авангардных скульптур, среди которых «Ангел-Хранитель», «Зарождение», «Эволюция», «Противостояние» и «Древо жизни». \n\nОсобенности скульптур: необычные, причудливые формы и яркая цветовая гамма. В качестве материала художник использовал бетон с разноцветной мозаикой (смальтой). \n\nКаждый из шедевров Ханов пытался наделить глубоким философским смыслом. \n\nСкульптурный ансамбль в Набережных Челнах был последней ступенью к созданию международного культурного центра духовного единения — Вселенского Храма"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4204941,
+              55.7441978
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 39,
+        "snapshotHash": "a7b620b1d03a3eb60edef9cecc02183d0c96a23d1b061a6732da34947a362a80",
+        "snapshot": {
+          "properties": {
+            "name": "Часовня водосвятная",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/5120632/2a00000182062f37572741b04c0fa5cde596/XXXL",
+            "kinds": "religion, other_temples, interesting_places",
+            "main_kind": "church",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3671303,
+              55.7143097
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 55,
+        "snapshotHash": "dae976c775e585acbe041592f045c92f7c9dd53c437563c42bff3ca45e236494",
+        "snapshot": {
+          "properties": {
+            "name": "Ключ",
+            "Картинка": "https://bileton.ru/uploads/large/7499ceb1e828c0c19dc0b604c5187e7d.jpg",
+            "kinds": "theatres_and_entertainments, cultural, interesting_places, other_theatres",
+            "main_kind": "theatre",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3482819,
+              55.7034073
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/00/79/34/49_big.jpg",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 57,
+        "snapshotHash": "4852fbf12db032458c230e766b9958fbee567c17bba0120dc8f1b77b10c64688",
+        "snapshot": {
+          "properties": {
+            "name": "памятник Низаметдинову",
+            "Картинка": "http://photos.wikimapia.org/p/00/00/79/34/49_big.jpg",
+            "kinds": "historic, monuments_and_memorials, interesting_places, monuments",
+            "main_kind": "historic",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "Памятник Равилю Низаметдинову в Набережных Челнах был открыт в 2003 году. \nЭто памятный знак в честь Низаметдинова Равиля Мифтаховича, Героя Социалистического Труда, заслуженного работника сельского хозяйства РСФСР. \n\nРасположение: пос. ЗЯБ, Комсомольский район, Набережные Челны, Республика Татарстан. \n\nАвторы: архитектор проекта — В. Манукян, скульптор — М. Гасимов. \n"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3494339,
+              55.702301
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "Поле картинки содержит текст вместо безопасного URL.",
+    "rawValue": "\"Чишма\" — небольшая мечеть на 70 человек, расположена в Новом городе за проспектом Яшьлек недалеко от 65 комплекса. Была построена в 2007 году по проекту архитектора М. Зарипова, высота единственного минарета — 18 метров.",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 59,
+        "snapshotHash": "e6f2843f8ed32e8024940e1b8fcf3c3708937d4e287eb09e898a659017e4dad5",
+        "snapshot": {
+          "properties": {
+            "name": "Чишма",
+            "Картинка": "\"Чишма\" — небольшая мечеть на 70 человек, расположена в Новом городе за проспектом Яшьлек недалеко от 65 комплекса. Была построена в 2007 году по проекту архитектора М. Зарипова, высота единственного минарета — 18 метров.",
+            "kinds": "religion, mosques, interesting_places",
+            "main_kind": "mosque",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "\"Чишма\" — небольшая мечеть на 70 человек, расположена в Новом городе за проспектом Яшьлек недалеко от 65 комплекса. Была построена в 2007 году по проекту архитектора М. Зарипова, высота единственного минарета — 18 метров."
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4508972,
+              55.7660522
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 67,
+        "snapshotHash": "9d7affaca6ec7a949c11caa328e338a0a5c4345adab32cc07e607174873e7874",
+        "snapshot": {
+          "properties": {
+            "name": "Ильинская церковь",
+            "Картинка": "https://elabugablago.ru/a/elabugablago/files/multifile/2366/14AV3424_pro.jpg",
+            "kinds": "religion, other_temples, interesting_places",
+            "main_kind": "church",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3273773,
+              55.703289
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 68,
+        "snapshotHash": "285a2e953cdbe8ce8bdc4a6dc2888e3ceb94cd2682ead17e93ec3cd01e728734",
+        "snapshot": {
+          "properties": {
+            "name": "Церковь Илии Пророка",
+            "Картинка": "https://ruvera.ru/wp-content/uploads/1487076723.207_m.jpg",
+            "kinds": "religion, other_temples, interesting_places",
+            "main_kind": "church",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3273277,
+              55.703289
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 69,
+        "snapshotHash": "b20f7a972508e1b640249ad01160af7c55260404e40500102b52b7e5f0a6d5fc",
+        "snapshot": {
+          "properties": {
+            "name": "Церковь Серафима Саровского",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/5098810/2a00000181d93d1f7ede3a945e061f11fc29/XXXL",
+            "kinds": "religion, other_temples, interesting_places",
+            "main_kind": "church",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3270035,
+              55.7030106
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 73,
+        "snapshotHash": "b523e52777c448935ac3625c3072e3f51a1ff200c1f881396f5da77d681e5a3f",
+        "snapshot": {
+          "properties": {
+            "name": "В. И. Ленину",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/13458328/2a0000018edd617c952b8060096c1c20d0c7/XXXL",
+            "kinds": "historic, monuments_and_memorials, interesting_places, monuments",
+            "main_kind": "historic",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3158989,
+              55.7096977
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 75,
+        "snapshotHash": "f439b8839bf3cfae019d79f2f782e2872628a58b2bf5c3066d2ff0250060ffda",
+        "snapshot": {
+          "properties": {
+            "name": "Пляж на Центральной",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/12813249/2a000001904b0e9ef0d5eda946367390a49a/L",
+            "kinds": "natural, interesting_places, beaches, other_beaches",
+            "main_kind": "beach",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3174629,
+              55.7020721
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 78,
+        "snapshotHash": "452101b24db47297c27d5d8cf46fecf8cf7f4c3d50453158473f1b513cdea4a5",
+        "snapshot": {
+          "properties": {
+            "name": "КамАЗ",
+            "Картинка": "https://chelny-biz.ru/upload/iblock/0ea/0eae7aafd1a785b671090df135f025ef.JPG",
+            "kinds": "wall_painting, cultural, urban_environment, interesting_places",
+            "main_kind": "wall_painting",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3138275,
+              55.6980247
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 83,
+        "snapshotHash": "8577d73685e136a150209e9385408c0cc7ec408320bc0ca5c960fe3bb75e6365",
+        "snapshot": {
+          "properties": {
+            "name": "Памятная плита строителей дома 10/36/3",
+            "Картинка": "https://sun9-33.userapi.com/impg/c840639/v840639242/6b1ab/-W1GVXPki7c.jpg?size=1280x652&quality=96&sign=522de3b169d5e773a0d104edf53665b7&type=album",
+            "kinds": "historic, monuments_and_memorials, interesting_places, monuments",
+            "main_kind": "historic",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.312645,
+              55.6891365
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 86,
+        "snapshotHash": "7855c246e1a731336a90cf8cc5746d1ee01c6d6e63b2e8bef842ec330908cc5c",
+        "snapshot": {
+          "properties": {
+            "name": "Вечный огонь",
+            "Картинка": "https://cont.ws/uploads/pic/2020/2/rodinamat2%5B1%5D.jpg",
+            "kinds": "historic, monuments_and_memorials, interesting_places, monuments",
+            "main_kind": "historic",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3046417,
+              55.6893349
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "pending",
+    "reason": "Описание «1» не содержит сведений об объекте и очищено.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 97,
+        "snapshotHash": "4c60dfa1e23ffa48a90345d18407edffaec171ac48568b58767b807c93af2456",
+        "snapshot": {
+          "properties": {
+            "name": "Храм Пресвятой Троицы",
+            "Картинка": "https://avatars.mds.yandex.net/i?id=398d439511bb59b86776f7ede1c2e0218e0d7389-5231958-images-thumbs&n=13&ref=image_snippet_one",
+            "kinds": "religion, other_temples, interesting_places",
+            "main_kind": "church",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "1"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.476326,
+              55.7947159
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "Поле картинки не является безопасным URL. Локальное фото пляжа в карточке «МюнхеН» не привязано без проверки.",
+    "rawValue": "/img/gorplaj.jpg",
+    "provenance": [
+      {
+        "source": "geo/foodnation.geojson",
+        "featureIndex": 52,
+        "snapshotHash": "cacc3b43f9c71940e3122bfc026e0e25c884da6f861325f6901ad6dcc7173596",
+        "snapshot": {
+          "properties": {
+            "Название": "МюнхеН",
+            "Картинка": "/img/gorplaj.jpg",
+            "Категории": "Доставка еды и обедов | ресторан | пиццерия",
+            "Адрес": "Республика Татарстан, Набережные Челны, 17-й комплекс, 4",
+            "Рейтинг": "4,4",
+            "Сайт": "http://мюнхен116.рф/",
+            "Телефон": "+7 (927) 048-46-48",
+            "Карточка организации": "https://yandex.ru/maps/org/myunkhen/17490999938",
+            "subkind": "restaurant",
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.406429,
+              55.743639
+            ]
+          }
+        },
+        "organizationUrl": "https://yandex.ru/maps/org/myunkhen/17490999938"
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 2,
+        "snapshotHash": "285f8dd307cae70abaf1210c24ae1bf6b3c21a573bbde199aea51030b18e623b",
+        "snapshot": {
+          "properties": {
+            "id": "way/42400164",
+            "@id": "way/42400164",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "park",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3869853,
+                  55.7227291
+                ],
+                [
+                  52.3875764,
+                  55.7230514
+                ],
+                [
+                  52.3866563,
+                  55.7235867
+                ],
+                [
+                  52.3860652,
+                  55.7232644
+                ],
+                [
+                  52.3869853,
+                  55.7227291
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/42400164",
+        "osm": "way/42400164",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 7,
+        "snapshotHash": "8f91b9ac74e471529f730bb53bc6d5c48f92cd030871c2b743af50f684914755",
+        "snapshot": {
+          "properties": {
+            "id": "way/68013466",
+            "@id": "way/68013466",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "forest",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4460021,
+                  55.7307863
+                ],
+                [
+                  52.4461377,
+                  55.7308601
+                ],
+                [
+                  52.4455716,
+                  55.7311895
+                ],
+                [
+                  52.4469392,
+                  55.7319347
+                ],
+                [
+                  52.4453595,
+                  55.7328539
+                ],
+                [
+                  52.4438563,
+                  55.7320349
+                ],
+                [
+                  52.4460021,
+                  55.7307863
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/68013466",
+        "osm": "way/68013466",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 8,
+        "snapshotHash": "f5f1a7157bfad06d665937aace71a878c48f38624f81f622ad00b5325150cd36",
+        "snapshot": {
+          "properties": {
+            "id": "way/107048515",
+            "@id": "way/107048515",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": "fence",
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4235599,
+                  55.7735616
+                ],
+                [
+                  52.423453,
+                  55.7734538
+                ],
+                [
+                  52.4233398,
+                  55.7733395
+                ],
+                [
+                  52.4235707,
+                  55.7732565
+                ],
+                [
+                  52.4238099,
+                  55.773417
+                ],
+                [
+                  52.4238128,
+                  55.7734413
+                ],
+                [
+                  52.423806,
+                  55.7734781
+                ],
+                [
+                  52.4237732,
+                  55.7735111
+                ],
+                [
+                  52.4237261,
+                  55.7735328
+                ],
+                [
+                  52.4236708,
+                  55.7735513
+                ],
+                [
+                  52.423622,
+                  55.7735602
+                ],
+                [
+                  52.4235599,
+                  55.7735616
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/107048515",
+        "osm": "way/107048515",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 10,
+        "snapshotHash": "bc3a2f77d676a3583127199fefbd1c755df515699447d650d6205e7478f00962",
+        "snapshot": {
+          "properties": {
+            "id": "way/188608678",
+            "@id": "way/188608678",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "forest",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4250386,
+                  55.7183942
+                ],
+                [
+                  52.4255164,
+                  55.7181055
+                ],
+                [
+                  52.4255623,
+                  55.7181055
+                ],
+                [
+                  52.4277232,
+                  55.7192729
+                ],
+                [
+                  52.427733,
+                  55.719272
+                ],
+                [
+                  52.4302825,
+                  55.7177918
+                ],
+                [
+                  52.4303187,
+                  55.7177527
+                ],
+                [
+                  52.4304236,
+                  55.7176906
+                ],
+                [
+                  52.4305496,
+                  55.7176759
+                ],
+                [
+                  52.4307332,
+                  55.717732
+                ],
+                [
+                  52.4308906,
+                  55.7178473
+                ],
+                [
+                  52.4308906,
+                  55.7179419
+                ],
+                [
+                  52.4308277,
+                  55.7180217
+                ],
+                [
+                  52.4306913,
+                  55.7180749
+                ],
+                [
+                  52.4304814,
+                  55.7180985
+                ],
+                [
+                  52.4302557,
+                  55.7181044
+                ],
+                [
+                  52.4301036,
+                  55.7181428
+                ],
+                [
+                  52.427457,
+                  55.7196896
+                ],
+                [
+                  52.4273903,
+                  55.7197042
+                ],
+                [
+                  52.4273198,
+                  55.7196959
+                ],
+                [
+                  52.4250426,
+                  55.7184777
+                ],
+                [
+                  52.4250203,
+                  55.71844
+                ],
+                [
+                  52.4250386,
+                  55.7183942
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/188608678",
+        "osm": "way/188608678",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 11,
+        "snapshotHash": "ef1367729b4fda0fe2d79b88d28717eb3b3f6604406ba655008f97b284b1d65d",
+        "snapshot": {
+          "properties": {
+            "id": "way/188608687",
+            "@id": "way/188608687",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "forest",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4241138,
+                  55.7164714
+                ],
+                [
+                  52.4240925,
+                  55.7164709
+                ],
+                [
+                  52.4238661,
+                  55.716345
+                ],
+                [
+                  52.423847,
+                  55.716344
+                ],
+                [
+                  52.4229892,
+                  55.7168467
+                ],
+                [
+                  52.4229907,
+                  55.7168625
+                ],
+                [
+                  52.424069,
+                  55.7174485
+                ],
+                [
+                  52.4241227,
+                  55.7174429
+                ],
+                [
+                  52.4242321,
+                  55.7173781
+                ],
+                [
+                  52.424259,
+                  55.7173786
+                ],
+                [
+                  52.4254085,
+                  55.7180168
+                ],
+                [
+                  52.4254088,
+                  55.7180324
+                ],
+                [
+                  52.425137,
+                  55.7181892
+                ],
+                [
+                  52.4250735,
+                  55.7181951
+                ],
+                [
+                  52.4247046,
+                  55.7180006
+                ],
+                [
+                  52.4246361,
+                  55.7180205
+                ],
+                [
+                  52.4245639,
+                  55.7180188
+                ],
+                [
+                  52.4238938,
+                  55.7176368
+                ],
+                [
+                  52.4238534,
+                  55.7176395
+                ],
+                [
+                  52.4237157,
+                  55.7177088
+                ],
+                [
+                  52.4236751,
+                  55.7177085
+                ],
+                [
+                  52.4222659,
+                  55.7169375
+                ],
+                [
+                  52.4222397,
+                  55.7168976
+                ],
+                [
+                  52.4222497,
+                  55.7168625
+                ],
+                [
+                  52.4222827,
+                  55.7168299
+                ],
+                [
+                  52.4253425,
+                  55.7150494
+                ],
+                [
+                  52.4254353,
+                  55.7150473
+                ],
+                [
+                  52.4256727,
+                  55.7151622
+                ],
+                [
+                  52.4257247,
+                  55.7151601
+                ],
+                [
+                  52.425836,
+                  55.7150995
+                ],
+                [
+                  52.4258917,
+                  55.7150974
+                ],
+                [
+                  52.4262775,
+                  55.7153064
+                ],
+                [
+                  52.426285,
+                  55.7153357
+                ],
+                [
+                  52.4261252,
+                  55.7154431
+                ],
+                [
+                  52.4261233,
+                  55.7154744
+                ],
+                [
+                  52.4269627,
+                  55.7159336
+                ],
+                [
+                  52.4270239,
+                  55.7159336
+                ],
+                [
+                  52.4271538,
+                  55.7158605
+                ],
+                [
+                  52.4272206,
+                  55.7158469
+                ],
+                [
+                  52.4298679,
+                  55.7172974
+                ],
+                [
+                  52.429905,
+                  55.7173517
+                ],
+                [
+                  52.4298753,
+                  55.7174102
+                ],
+                [
+                  52.4298382,
+                  55.7174395
+                ],
+                [
+                  52.4297984,
+                  55.7174431
+                ],
+                [
+                  52.4297594,
+                  55.7174358
+                ],
+                [
+                  52.4284495,
+                  55.716714
+                ],
+                [
+                  52.4284134,
+                  55.7167156
+                ],
+                [
+                  52.4281165,
+                  55.7168521
+                ],
+                [
+                  52.4280367,
+                  55.7168617
+                ],
+                [
+                  52.4268898,
+                  55.7162208
+                ],
+                [
+                  52.4268951,
+                  55.7161823
+                ],
+                [
+                  52.4270158,
+                  55.7161114
+                ],
+                [
+                  52.4270184,
+                  55.7160759
+                ],
+                [
+                  52.4269817,
+                  55.7160272
+                ],
+                [
+                  52.4269082,
+                  55.7160124
+                ],
+                [
+                  52.4268321,
+                  55.7160242
+                ],
+                [
+                  52.4267141,
+                  55.7160937
+                ],
+                [
+                  52.4266616,
+                  55.716107
+                ],
+                [
+                  52.4265986,
+                  55.7160966
+                ],
+                [
+                  52.4263336,
+                  55.7159474
+                ],
+                [
+                  52.4263494,
+                  55.7159119
+                ],
+                [
+                  52.4264412,
+                  55.7158616
+                ],
+                [
+                  52.4264569,
+                  55.7158247
+                ],
+                [
+                  52.4258273,
+                  55.715504
+                ],
+                [
+                  52.4257617,
+                  55.715501
+                ],
+                [
+                  52.4241138,
+                  55.7164714
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/188608687",
+        "osm": "way/188608687",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 12,
+        "snapshotHash": "f805d79eba33476ff8649aa5d4ba8bffc9b0a140e7c80688971e1a94c52e36b5",
+        "snapshot": {
+          "properties": {
+            "id": "way/188608693",
+            "@id": "way/188608693",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "forest",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4257864,
+                  55.7190669
+                ],
+                [
+                  52.4257779,
+                  55.7190274
+                ],
+                [
+                  52.4258339,
+                  55.7189931
+                ],
+                [
+                  52.4259081,
+                  55.7189921
+                ],
+                [
+                  52.4270795,
+                  55.7196295
+                ],
+                [
+                  52.4270881,
+                  55.7196576
+                ],
+                [
+                  52.4270653,
+                  55.7196785
+                ],
+                [
+                  52.4270296,
+                  55.7196905
+                ],
+                [
+                  52.4269875,
+                  55.7196847
+                ],
+                [
+                  52.4257864,
+                  55.7190669
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/188608693",
+        "osm": "way/188608693",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 14,
+        "snapshotHash": "40c4c7562cb3e74e4bfdcd39a62733d565d5ad008c79fcf3cf6559d92a65e13d",
+        "snapshot": {
+          "properties": {
+            "id": "way/365157447",
+            "@id": "way/365157447",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": "Пришкольный садовый участок",
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3163689,
+                  55.6956561
+                ],
+                [
+                  52.3169782,
+                  55.6954297
+                ],
+                [
+                  52.3171283,
+                  55.695558
+                ],
+                [
+                  52.3175024,
+                  55.695419
+                ],
+                [
+                  52.3176669,
+                  55.6955596
+                ],
+                [
+                  52.3166836,
+                  55.695925
+                ],
+                [
+                  52.3163689,
+                  55.6956561
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/365157447",
+        "osm": "way/365157447",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 15,
+        "snapshotHash": "21cf2736ff0cc25b7f5f10797799e071c1a9e389b805dbc53760d46f09cf762a",
+        "snapshot": {
+          "properties": {
+            "id": "way/365159189",
+            "@id": "way/365159189",
+            "access": null,
+            "addr:city": "Набережные Челны",
+            "addr:street": "проспект Мусы Джалиля",
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "park",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3123632,
+                  55.6966007
+                ],
+                [
+                  52.3115402,
+                  55.6969069
+                ],
+                [
+                  52.3109548,
+                  55.6964071
+                ],
+                [
+                  52.3117778,
+                  55.6961009
+                ],
+                [
+                  52.3123632,
+                  55.6966007
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/365159189",
+        "osm": "way/365159189",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 17,
+        "snapshotHash": "6c5d7a4cd9b56a25bc3d4a4a1c0d310e766abc18e477a6d16a3a1af2493945b9",
+        "snapshot": {
+          "properties": {
+            "id": "way/435988179",
+            "@id": "way/435988179",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3054474,
+                  55.6816581
+                ],
+                [
+                  52.3054215,
+                  55.6816449
+                ],
+                [
+                  52.3054059,
+                  55.6816273
+                ],
+                [
+                  52.3054027,
+                  55.6816077
+                ],
+                [
+                  52.3054122,
+                  55.6815888
+                ],
+                [
+                  52.3054332,
+                  55.681573
+                ],
+                [
+                  52.3054628,
+                  55.6815627
+                ],
+                [
+                  52.3054971,
+                  55.681559
+                ],
+                [
+                  52.3055314,
+                  55.6815626
+                ],
+                [
+                  52.3055611,
+                  55.6815729
+                ],
+                [
+                  52.3055822,
+                  55.6815886
+                ],
+                [
+                  52.3055918,
+                  55.6816075
+                ],
+                [
+                  52.3055886,
+                  55.6816271
+                ],
+                [
+                  52.3055731,
+                  55.6816448
+                ],
+                [
+                  52.3055473,
+                  55.681658
+                ],
+                [
+                  52.3055148,
+                  55.6816652
+                ],
+                [
+                  52.3054799,
+                  55.6816652
+                ],
+                [
+                  52.3054474,
+                  55.6816581
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/435988179",
+        "osm": "way/435988179",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 18,
+        "snapshotHash": "3d436f58904c2abc5a1722e17e5af213bac3347d9e8366635886280a61223fed",
+        "snapshot": {
+          "properties": {
+            "id": "way/435988180",
+            "@id": "way/435988180",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.305735,
+                  55.6807751
+                ],
+                [
+                  52.3057442,
+                  55.6807969
+                ],
+                [
+                  52.3057357,
+                  55.6808187
+                ],
+                [
+                  52.3057113,
+                  55.6808363
+                ],
+                [
+                  52.3056757,
+                  55.6808461
+                ],
+                [
+                  52.3056361,
+                  55.6808463
+                ],
+                [
+                  52.3056003,
+                  55.6808368
+                ],
+                [
+                  52.3055754,
+                  55.6808195
+                ],
+                [
+                  52.3055662,
+                  55.6807977
+                ],
+                [
+                  52.3055747,
+                  55.6807759
+                ],
+                [
+                  52.3055991,
+                  55.6807583
+                ],
+                [
+                  52.3056347,
+                  55.6807485
+                ],
+                [
+                  52.3056743,
+                  55.6807483
+                ],
+                [
+                  52.3057101,
+                  55.6807578
+                ],
+                [
+                  52.305735,
+                  55.6807751
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/435988180",
+        "osm": "way/435988180",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 19,
+        "snapshotHash": "52714bbf18fc7762149c1553c9adfc97f13bbce953c3b36dab6dffea20ae6ffc",
+        "snapshot": {
+          "properties": {
+            "id": "way/478438145",
+            "@id": "way/478438145",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3143484,
+                  55.7113807
+                ],
+                [
+                  52.3144232,
+                  55.7113502
+                ],
+                [
+                  52.3144209,
+                  55.7113424
+                ],
+                [
+                  52.3144676,
+                  55.7113121
+                ],
+                [
+                  52.3145283,
+                  55.7114239
+                ],
+                [
+                  52.3143752,
+                  55.7114861
+                ],
+                [
+                  52.3143613,
+                  55.7114752
+                ],
+                [
+                  52.3143765,
+                  55.7114653
+                ],
+                [
+                  52.3143362,
+                  55.7114326
+                ],
+                [
+                  52.3143839,
+                  55.711414
+                ],
+                [
+                  52.3143484,
+                  55.7113807
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/478438145",
+        "osm": "way/478438145",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 20,
+        "snapshotHash": "3d3bda4365a4d5c43cd65a7661b73ba9d8cfb8d39913e9ac06217bc06284ed9e",
+        "snapshot": {
+          "properties": {
+            "id": "way/478438147",
+            "@id": "way/478438147",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3143491,
+                  55.7112479
+                ],
+                [
+                  52.3141757,
+                  55.7113075
+                ],
+                [
+                  52.3141317,
+                  55.7112676
+                ],
+                [
+                  52.3143051,
+                  55.7112073
+                ],
+                [
+                  52.3143491,
+                  55.7112479
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/478438147",
+        "osm": "way/478438147",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 22,
+        "snapshotHash": "556210f94916edd31832e8c3880cab5e49737be7548c1552fe1a357176a615bd",
+        "snapshot": {
+          "properties": {
+            "id": "way/599870045",
+            "@id": "way/599870045",
+            "access": "private",
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": "fence",
+            "description": "Прогулочный двор для пациентов психоневрологического диспансера",
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3881881,
+                  55.7244811
+                ],
+                [
+                  52.3887201,
+                  55.7241597
+                ],
+                [
+                  52.3890872,
+                  55.7243525
+                ],
+                [
+                  52.3894918,
+                  55.724565
+                ],
+                [
+                  52.3898728,
+                  55.7247651
+                ],
+                [
+                  52.3893408,
+                  55.7250865
+                ],
+                [
+                  52.3889598,
+                  55.7248864
+                ],
+                [
+                  52.3885551,
+                  55.7246738
+                ],
+                [
+                  52.3881881,
+                  55.7244811
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/599870045",
+        "osm": "way/599870045",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "access",
+    "status": "pending",
+    "reason": "Частный сад не следует считать общедоступным парком.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 22,
+        "snapshotHash": "556210f94916edd31832e8c3880cab5e49737be7548c1552fe1a357176a615bd",
+        "snapshot": {
+          "properties": {
+            "id": "way/599870045",
+            "@id": "way/599870045",
+            "access": "private",
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": "fence",
+            "description": "Прогулочный двор для пациентов психоневрологического диспансера",
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3881881,
+                  55.7244811
+                ],
+                [
+                  52.3887201,
+                  55.7241597
+                ],
+                [
+                  52.3890872,
+                  55.7243525
+                ],
+                [
+                  52.3894918,
+                  55.724565
+                ],
+                [
+                  52.3898728,
+                  55.7247651
+                ],
+                [
+                  52.3893408,
+                  55.7250865
+                ],
+                [
+                  52.3889598,
+                  55.7248864
+                ],
+                [
+                  52.3885551,
+                  55.7246738
+                ],
+                [
+                  52.3881881,
+                  55.7244811
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/599870045",
+        "osm": "way/599870045",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 23,
+        "snapshotHash": "961780bea89676a6c2558b382d6e1bcc4ac6545954ef0ad509345c0bc4bfa13d",
+        "snapshot": {
+          "properties": {
+            "id": "way/606583502",
+            "@id": "way/606583502",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "recreation_ground",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3291781,
+                  55.680513
+                ],
+                [
+                  52.3293384,
+                  55.6804188
+                ],
+                [
+                  52.3293902,
+                  55.6804468
+                ],
+                [
+                  52.32923,
+                  55.680541
+                ],
+                [
+                  52.3291781,
+                  55.680513
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/606583502",
+        "osm": "way/606583502",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 28,
+        "snapshotHash": "7e7ede06c4c7f0483892919d8fac2b95dd6a6e8aa42aea53dcf9bab4ae88f896",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272942",
+            "@id": "way/809272942",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4027207,
+                  55.7409833
+                ],
+                [
+                  52.4027445,
+                  55.740869
+                ],
+                [
+                  52.4029762,
+                  55.7408365
+                ],
+                [
+                  52.4029495,
+                  55.7409841
+                ],
+                [
+                  52.4027207,
+                  55.7409833
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272942",
+        "osm": "way/809272942",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 29,
+        "snapshotHash": "3298480d68aa8dfd32462a4e2abcd52f3926995915b17e4aa47529236b12f463",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272945",
+            "@id": "way/809272945",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4020444,
+                  55.7415705
+                ],
+                [
+                  52.4020934,
+                  55.7414218
+                ],
+                [
+                  52.4022525,
+                  55.7414324
+                ],
+                [
+                  52.4022354,
+                  55.7414866
+                ],
+                [
+                  52.4020444,
+                  55.7415705
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272945",
+        "osm": "way/809272945",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 30,
+        "snapshotHash": "3b32e9d21b6e2d2afe4b8ad4a4ef960acb5071f2bd2e41bb913030b56855032e",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272946",
+            "@id": "way/809272946",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.402136,
+                  55.7413276
+                ],
+                [
+                  52.4022224,
+                  55.7410241
+                ],
+                [
+                  52.4023736,
+                  55.7410253
+                ],
+                [
+                  52.4022797,
+                  55.7413376
+                ],
+                [
+                  52.402136,
+                  55.7413276
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272946",
+        "osm": "way/809272946",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 31,
+        "snapshotHash": "0ee9729178d42ba73cded3143d7a0a5daa807dc708d2144dae73df21827fd196",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272947",
+            "@id": "way/809272947",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4023984,
+                  55.7412061
+                ],
+                [
+                  52.4024549,
+                  55.7410276
+                ],
+                [
+                  52.4026451,
+                  55.7410289
+                ],
+                [
+                  52.4025893,
+                  55.7412105
+                ],
+                [
+                  52.4023984,
+                  55.7412061
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272947",
+        "osm": "way/809272947",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 32,
+        "snapshotHash": "6a74bc389bd1ac7fe782d7367f74edfc3493fd8027b985174bf445dbe1912fa4",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272948",
+            "@id": "way/809272948",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4026281,
+                  55.7413083
+                ],
+                [
+                  52.4027116,
+                  55.7410281
+                ],
+                [
+                  52.402937,
+                  55.7410287
+                ],
+                [
+                  52.4029065,
+                  55.7411868
+                ],
+                [
+                  52.4026281,
+                  55.7413083
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272948",
+        "osm": "way/809272948",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 33,
+        "snapshotHash": "5ce6c60b30f6ebf209e4495d814bb24b6f7b858eb51aae9e8d5ace1e9364d138",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272949",
+            "@id": "way/809272949",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4023266,
+                  55.7414411
+                ],
+                [
+                  52.4023717,
+                  55.7413117
+                ],
+                [
+                  52.4025497,
+                  55.7413142
+                ],
+                [
+                  52.402543,
+                  55.7413472
+                ],
+                [
+                  52.4023266,
+                  55.7414411
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272949",
+        "osm": "way/809272949",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 34,
+        "snapshotHash": "b935229356cdaed62d0f14c7eefa393c3a908b46ef52b0838b930be2deba6b73",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272950",
+            "@id": "way/809272950",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4028021,
+                  55.7415743
+                ],
+                [
+                  52.4025205,
+                  55.7416256
+                ],
+                [
+                  52.4026023,
+                  55.7413802
+                ],
+                [
+                  52.4028228,
+                  55.7412836
+                ],
+                [
+                  52.4028815,
+                  55.7412843
+                ],
+                [
+                  52.4028021,
+                  55.7415743
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272950",
+        "osm": "way/809272950",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 35,
+        "snapshotHash": "43d7097f537f9cdb69fe8773d9fc3056595f52b2b446b3317532468b2d8e8300",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272955",
+            "@id": "way/809272955",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4026661,
+                  55.7409818
+                ],
+                [
+                  52.4024252,
+                  55.7409803
+                ],
+                [
+                  52.4021121,
+                  55.7409783
+                ],
+                [
+                  52.4021129,
+                  55.740966
+                ],
+                [
+                  52.4024421,
+                  55.7409148
+                ],
+                [
+                  52.4026888,
+                  55.7408765
+                ],
+                [
+                  52.4026661,
+                  55.7409818
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272955",
+        "osm": "way/809272955",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 36,
+        "snapshotHash": "12e0f6ac11046f384dec0b9bbeb9e4c78dfbc1c6fc0d4df60cdda673d089c5ef",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272961",
+            "@id": "way/809272961",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4022386,
+                  55.7416811
+                ],
+                [
+                  52.4022894,
+                  55.7415167
+                ],
+                [
+                  52.4025306,
+                  55.7414133
+                ],
+                [
+                  52.4024539,
+                  55.7416379
+                ],
+                [
+                  52.4022386,
+                  55.7416811
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272961",
+        "osm": "way/809272961",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 37,
+        "snapshotHash": "d4f710cef9465fb435b149660523c052b939fde14d31d64936aff809ef3cec80",
+        "snapshot": {
+          "properties": {
+            "id": "way/809272962",
+            "@id": "way/809272962",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": "flowerbed",
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4021564,
+                  55.7416958
+                ],
+                [
+                  52.4019809,
+                  55.741732
+                ],
+                [
+                  52.4020193,
+                  55.7416402
+                ],
+                [
+                  52.4022057,
+                  55.7415607
+                ],
+                [
+                  52.4021564,
+                  55.7416958
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/809272962",
+        "osm": "way/809272962",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 38,
+        "snapshotHash": "a3e0eb2a1f866ff5a1c4a8f28712a398941161c6c996b799c8996fcc10438cf2",
+        "snapshot": {
+          "properties": {
+            "id": "way/818386461",
+            "@id": "way/818386461",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "recreation_ground",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.3853962,
+                  55.7243876
+                ],
+                [
+                  52.3838421,
+                  55.7235821
+                ],
+                [
+                  52.3842103,
+                  55.7233568
+                ],
+                [
+                  52.3857642,
+                  55.7241624
+                ],
+                [
+                  52.3853962,
+                  55.7243876
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/818386461",
+        "osm": "way/818386461",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 41,
+        "snapshotHash": "f8f0f7064f0c503175f9118b22a56a7bb71d418679d7ad6ff963522f1ae9fb41",
+        "snapshot": {
+          "properties": {
+            "id": "way/996107803",
+            "@id": "way/996107803",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": "kitchen",
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "garden",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.4207248,
+                  55.774184
+                ],
+                [
+                  52.4203969,
+                  55.7739687
+                ],
+                [
+                  52.4205472,
+                  55.7738963
+                ],
+                [
+                  52.4208751,
+                  55.7741116
+                ],
+                [
+                  52.4207248,
+                  55.774184
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/996107803",
+        "osm": "way/996107803",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 43,
+        "snapshotHash": "b531abc7d4bfa0faa885bbf2973436b0cd14cfe5333ec0699585d36aa737d436",
+        "snapshot": {
+          "properties": {
+            "id": "way/1124640715",
+            "@id": "way/1124640715",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": "forest",
+            "leisure": null,
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.345393,
+                  55.7264757
+                ],
+                [
+                  52.3454319,
+                  55.7264802
+                ],
+                [
+                  52.3456022,
+                  55.7265678
+                ],
+                [
+                  52.3456156,
+                  55.7265693
+                ],
+                [
+                  52.3457296,
+                  55.7265089
+                ],
+                [
+                  52.3457283,
+                  55.7265014
+                ],
+                [
+                  52.3455479,
+                  55.726424
+                ],
+                [
+                  52.3455231,
+                  55.7264311
+                ],
+                [
+                  52.3454956,
+                  55.7264455
+                ],
+                [
+                  52.3454761,
+                  55.7264402
+                ],
+                [
+                  52.3454768,
+                  55.7264209
+                ],
+                [
+                  52.3455821,
+                  55.7263549
+                ],
+                [
+                  52.3456103,
+                  55.7263465
+                ],
+                [
+                  52.3456297,
+                  55.7263484
+                ],
+                [
+                  52.3458919,
+                  55.7264912
+                ],
+                [
+                  52.3458926,
+                  55.7265029
+                ],
+                [
+                  52.3456545,
+                  55.7266388
+                ],
+                [
+                  52.3456371,
+                  55.7266377
+                ],
+                [
+                  52.3453789,
+                  55.7264965
+                ],
+                [
+                  52.3453796,
+                  55.7264836
+                ],
+                [
+                  52.345393,
+                  55.7264757
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/1124640715",
+        "osm": "way/1124640715",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "unnamed",
+    "status": "pending",
+    "reason": "В исходных данных нет названия; имя не угадано.",
+    "provenance": [
+      {
+        "source": "geo/parks.geojson",
+        "featureIndex": 44,
+        "snapshotHash": "9b49e180de488681a7d3806031e130a2d5fefc7c1765dbf1746ef3fc32fa009f",
+        "snapshot": {
+          "properties": {
+            "id": "way/1216006675",
+            "@id": "way/1216006675",
+            "access": null,
+            "addr:city": null,
+            "addr:street": null,
+            "alt_name:en": null,
+            "barrier": null,
+            "description": null,
+            "dog": null,
+            "garden:style": null,
+            "garden:type": null,
+            "landuse": null,
+            "leisure": "park",
+            "name": null,
+            "name:be": null,
+            "name:de": null,
+            "name:en": null,
+            "name:fa": null,
+            "name:ru": null,
+            "name:uk": null,
+            "natural": null,
+            "note": null,
+            "opening_hours": null,
+            "smoking": null,
+            "start_date": null,
+            "surface": null,
+            "type": null,
+            "idi": null,
+            "group": null,
+            "icon": null,
+            "Картинка": null,
+            "Описание": null
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  52.417957,
+                  55.7406123
+                ],
+                [
+                  52.417788,
+                  55.7405308
+                ],
+                [
+                  52.4181662,
+                  55.7402998
+                ],
+                [
+                  52.4179355,
+                  55.7401941
+                ],
+                [
+                  52.4175466,
+                  55.7404221
+                ],
+                [
+                  52.4173588,
+                  55.7403224
+                ],
+                [
+                  52.4176753,
+                  55.7401382
+                ],
+                [
+                  52.4174393,
+                  55.7400159
+                ],
+                [
+                  52.4179006,
+                  55.739735
+                ],
+                [
+                  52.4187294,
+                  55.7401563
+                ],
+                [
+                  52.417957,
+                  55.7406123
+                ]
+              ]
+            ]
+          }
+        },
+        "sourceId": "way/1216006675",
+        "osm": "way/1216006675",
+        "notes": [
+          "unnamed"
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/03/50/85/95_full.jpg",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 11,
+        "snapshotHash": "a4ebc7f043697ef7e4219b59a267e80227364b27f94d283014098772e7988bd6",
+        "snapshot": {
+          "properties": {
+            "id": "4098172",
+            "xid": "N5050913194",
+            "name": "Зодиак",
+            "dist": 3118.46131223,
+            "rate": 1,
+            "osm": "node/5050913194",
+            "wikidata": null,
+            "kinds": "other_amusement_rides,amusements",
+            "subkind": "amusement",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": "http://photos.wikimapia.org/p/00/03/50/85/95_full.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4234467,
+              55.7543221
+            ]
+          }
+        },
+        "sourceId": "4098172",
+        "osm": "node/5050913194",
+        "xid": "N5050913194"
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "resolved",
+    "reason": "URL из поля описания не показан как текст; сохранён в исходном снимке и подходящем поле.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 15,
+        "snapshotHash": "f70bbe999d7b01920b0ff07733cb83511810da1987843bace712478846ed1098",
+        "snapshot": {
+          "properties": {
+            "id": "8238875",
+            "xid": "N5273561386",
+            "name": "Батуты",
+            "dist": 3150.73957439,
+            "rate": 1,
+            "osm": "node/5273561386",
+            "wikidata": null,
+            "kinds": "other_amusement_rides,amusements",
+            "subkind": "amusement",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "https://i.ytimg.com/vi/2Y335f3uiVc/maxresdefault.jpg",
+            "Картинка": "https://i.ytimg.com/vi/2Y335f3uiVc/maxresdefault.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4251595,
+              55.7542076
+            ]
+          }
+        },
+        "sourceId": "8238875",
+        "osm": "node/5273561386",
+        "xid": "N5273561386"
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/02/45/34/10_full.jpg",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 19,
+        "snapshotHash": "4c10254cfc4f618accab8538e22fe380a4a29290795bee5bdf4529d5d4d53864",
+        "snapshot": {
+          "properties": {
+            "id": "8238881",
+            "xid": "N1183409091",
+            "name": "Стелла-Магнетик",
+            "dist": 3209.39269278,
+            "rate": 1,
+            "osm": "node/1183409091",
+            "wikidata": null,
+            "kinds": "other_amusement_rides,amusements",
+            "subkind": "amusement",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "",
+            "Картинка": "http://photos.wikimapia.org/p/00/02/45/34/10_full.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4259644,
+              55.7545738
+            ]
+          }
+        },
+        "sourceId": "8238881",
+        "osm": "node/1183409091",
+        "xid": "N1183409091"
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "status": "pending",
+    "reason": "HTTP-изображение исключено: HTTPS и доступность не проверены.",
+    "rawValue": "http://photos.wikimapia.org/p/00/03/32/25/30_full.jpg",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 23,
+        "snapshotHash": "f413dc85e7547dc0933623c9449d07fd68f44132608d66cb04ea4e04b331cf62",
+        "snapshot": {
+          "properties": {
+            "id": "4098188",
+            "xid": "N5050913193",
+            "name": "Вальс",
+            "dist": 3271.73349058,
+            "rate": 1,
+            "osm": "node/5050913193",
+            "wikidata": null,
+            "kinds": "other_amusement_rides,amusements",
+            "subkind": "amusement",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "",
+            "Картинка": "http://photos.wikimapia.org/p/00/03/32/25/30_full.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4241409,
+              55.7556534
+            ]
+          }
+        },
+        "sourceId": "4098188",
+        "osm": "node/5050913193",
+        "xid": "N5050913193"
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "resolved",
+    "reason": "URL из поля описания не показан как текст; сохранён в исходном снимке и подходящем поле.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 37,
+        "snapshotHash": "b609aff344beffe642b7fb750c69af6a263c1c9cc79853def2bae36aca3eb68b",
+        "snapshot": {
+          "properties": {
+            "id": "4097837",
+            "xid": "W120000331",
+            "name": "Мотель Союз",
+            "dist": 7034.13526381,
+            "rate": 2,
+            "osm": "way/120000331",
+            "wikidata": null,
+            "kinds": "accomodations,motels",
+            "subkind": "hostel",
+            "group": null,
+            "idi": null,
+            "icon": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid6537481/motel_soyuz_/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=118382718&from=sem-y7-00000000-118382718%7C5545006237%7C%7Bcreative%7D%7C54362727102%7C0%7Cno%7Ctype1%7Cdesktop%7C54362727102%7C0%7C%7C%7C54362727102%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=7411802460994666495",
+            "Описание": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid6537481/motel_soyuz_/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=118382718&from=sem-y7-00000000-118382718%7C5545006237%7C%7Bcreative%7D%7C54362727102%7C0%7Cno%7Ctype1%7Cdesktop%7C54362727102%7C0%7C%7C%7C54362727102%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=7411802460994666495",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/481843/2a000001622b6962a035aa31d5c95dd04501/L"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.4584732,
+              55.6734772
+            ]
+          }
+        },
+        "sourceId": "4097837",
+        "osm": "way/120000331",
+        "xid": "W120000331"
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "resolved",
+    "reason": "URL из поля описания не показан как текст; сохранён в исходном снимке и подходящем поле.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 46,
+        "snapshotHash": "6e9627f3588fb832ccb06bd893c9f930dea1acab41fbb5a940a32f5bb2c90ea5",
+        "snapshot": {
+          "properties": {
+            "id": "6038387",
+            "xid": "W122544059",
+            "name": "Элит плюс",
+            "dist": 9553.73661583,
+            "rate": 1,
+            "osm": "way/122544059",
+            "wikidata": null,
+            "kinds": "accomodations,other_hotels",
+            "subkind": "hostel",
+            "group": null,
+            "idi": null,
+            "icon": "",
+            "Описание": "https://avatars.mds.yandex.net/get-altay/15289836/2a000001962f13fb6b438cc705d0f4fdcd06/XXXL",
+            "Картинка": "https://avatars.mds.yandex.net/get-altay/15289836/2a000001962f13fb6b438cc705d0f4fdcd06/XXXL"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.2912483,
+              55.6709518
+            ]
+          }
+        },
+        "sourceId": "6038387",
+        "osm": "way/122544059",
+        "xid": "W122544059"
+      }
+    ]
+  },
+  {
+    "kind": "field_quality",
+    "status": "resolved",
+    "reason": "URL из поля описания не показан как текст; сохранён в исходном снимке и подходящем поле.",
+    "field": "description",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 47,
+        "snapshotHash": "426fb1e15801b467d0c234a7105694a6f4fe7d4fbc45548f1bdba5ead0145267",
+        "snapshot": {
+          "properties": {
+            "id": "4097777",
+            "xid": "N6658319828",
+            "name": "Берёзка",
+            "dist": 9677.89153003,
+            "rate": 1,
+            "osm": "node/6658319828",
+            "wikidata": null,
+            "kinds": "accomodations,guest_houses",
+            "subkind": "hostel",
+            "group": null,
+            "idi": null,
+            "icon": "",
+            "Описание": "https://travel.yandex.ru/hotels/naberezhnie-chelny/beriozka/",
+            "Картинка": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.3377533,
+              55.8071442
+            ]
+          }
+        },
+        "sourceId": "4097777",
+        "osm": "node/6658319828",
+        "xid": "N6658319828"
+      }
+    ]
+  },
+  {
+    "kind": "invalid_geometry",
+    "status": "pending",
+    "reason": "Геометрия отсутствует или некорректна. Объект не добавлен на карту; исходная запись сохранена без догадок.",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 48,
+        "snapshotHash": "8b6e1ff957aaf0724c9e5e946d3d8c7837f57149baf0cda188e0ac15f5db8dc1",
+        "snapshot": {
+          "properties": {
+            "id": "https://kamazhotel.ru/",
+            "xid": null,
+            "name": null,
+            "dist": null,
+            "rate": null,
+            "osm": null,
+            "wikidata": null,
+            "kinds": null,
+            "subkind": null,
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": null
+          },
+          "geometry": null
+        },
+        "sourceId": "https://kamazhotel.ru/"
+      }
+    ]
+  },
+  {
+    "kind": "invalid_geometry",
+    "status": "pending",
+    "reason": "Геометрия отсутствует или некорректна. Объект не добавлен на карту; исходная запись сохранена без догадок.",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 49,
+        "snapshotHash": "11e9da0dbbfcd613d9759f39cbc267f18ee4535d3ee31dc56f90a974de47da99",
+        "snapshot": {
+          "properties": {
+            "id": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid6469652/otel_kamarooms/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=117839498&from=sem-y7-00000000-117839498%7C5537384972%7C%7Bcreative%7D%7C54217246081%7C0%7Cno%7Ctype1%7Cdesktop%7C54217246081%7C0%7C%7C%7C54217246081%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=7152138815685263359",
+            "xid": null,
+            "name": null,
+            "dist": null,
+            "rate": null,
+            "osm": null,
+            "wikidata": null,
+            "kinds": null,
+            "subkind": null,
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": null
+          },
+          "geometry": null
+        },
+        "sourceId": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid6469652/otel_kamarooms/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=117839498&from=sem-y7-00000000-117839498%7C5537384972%7C%7Bcreative%7D%7C54217246081%7C0%7Cno%7Ctype1%7Cdesktop%7C54217246081%7C0%7C%7C%7C54217246081%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=7152138815685263359"
+      }
+    ]
+  },
+  {
+    "kind": "invalid_geometry",
+    "status": "pending",
+    "reason": "Геометрия отсутствует или некорректна. Объект не добавлен на карту; исходная запись сохранена без догадок.",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 50,
+        "snapshotHash": "8c257e5fd1899a5fab963ac0c83969421ec1c37621fe21dbe7121e5e36f09edd",
+        "snapshot": {
+          "properties": {
+            "id": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid7704634/costa_hotel_3/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=117839498&from=sem-y7-00000000-117839498%7C5537384972%7C%7Bcreative%7D%7C54217246081%7C0%7Cno%7Ctype1%7Cdesktop%7C54217246081%7C0%7C%7C%7C54217246081%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=739681455541846015",
+            "xid": null,
+            "name": null,
+            "dist": null,
+            "rate": null,
+            "osm": null,
+            "wikidata": null,
+            "kinds": null,
+            "subkind": null,
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": null
+          },
+          "geometry": null
+        },
+        "sourceId": "https://ostrovok.ru/hotel/russia/naberezhnye_chelny/mid7704634/costa_hotel_3/?utm_source=yandex&utm_medium=cpc&utm_term=---autotargeting&utm_campaign=117839498&from=sem-y7-00000000-117839498%7C5537384972%7C%7Bcreative%7D%7C54217246081%7C0%7Cno%7Ctype1%7Cdesktop%7C54217246081%7C0%7C%7C%7C54217246081%7C1%7Cpremium%7Cnone%7Csearch%7C10502%7Cnone&yclid=739681455541846015"
+      }
+    ]
+  },
+  {
+    "kind": "invalid_geometry",
+    "status": "pending",
+    "reason": "Геометрия отсутствует или некорректна. Объект не добавлен на карту; исходная запись сохранена без догадок.",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 51,
+        "snapshotHash": "e4510633e901bbd6b532bb767c415257cc996b4baf9da8388a12d70817e13cf7",
+        "snapshot": {
+          "properties": {
+            "id": "https://travel.yandex.ru/hotels/moscow/krokuss-tushino/?utm_source=yandex&utm_medium=search&utm_campaign=cn:dsa_htl_hotel-name.moskva_ru_all%7Ccid:118629057&utm_term=tid:205561483020%7Ctn:&utm_content=aid:1872292898860729690%7Cbi:1872292898860729690%7Cct:type1%7Cgid:5561483020%7Cpst:1%7Cpst:premium%7Cdt:desktop%7Cplс:none%7Cplct:search%7Ccgci:0%7Crn:Париж%7Crid:10502%7Crtid:205561483020%7Cmain&adj_campaign=dsa_htl_hotel_name_moskva_ru_all%20(118629057)&adj_adgroup=5561483020%20(5561483020)&adj_idfa=&adj_oaid=&adj_gps_adid=&adj_creative_id=1872292898860729690&adj_ya_click_id=11588599734541746175&adj_publisher_id=5561483020&yclid=11588599734541746175",
+            "xid": null,
+            "name": null,
+            "dist": null,
+            "rate": null,
+            "osm": null,
+            "wikidata": null,
+            "kinds": null,
+            "subkind": null,
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": null
+          },
+          "geometry": null
+        },
+        "sourceId": "https://travel.yandex.ru/hotels/moscow/krokuss-tushino/?utm_source=yandex&utm_medium=search&utm_campaign=cn:dsa_htl_hotel-name.moskva_ru_all%7Ccid:118629057&utm_term=tid:205561483020%7Ctn:&utm_content=aid:1872292898860729690%7Cbi:1872292898860729690%7Cct:type1%7Cgid:5561483020%7Cpst:1%7Cpst:premium%7Cdt:desktop%7Cplс:none%7Cplct:search%7Ccgci:0%7Crn:Париж%7Crid:10502%7Crtid:205561483020%7Cmain&adj_campaign=dsa_htl_hotel_name_moskva_ru_all%20(118629057)&adj_adgroup=5561483020%20(5561483020)&adj_idfa=&adj_oaid=&adj_gps_adid=&adj_creative_id=1872292898860729690&adj_ya_click_id=11588599734541746175&adj_publisher_id=5561483020&yclid=11588599734541746175"
+      }
+    ]
+  },
+  {
+    "kind": "invalid_geometry",
+    "status": "pending",
+    "reason": "Геометрия отсутствует или некорректна. Объект не добавлен на карту; исходная запись сохранена без догадок.",
+    "provenance": [
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 52,
+        "snapshotHash": "067c9f1a5b665195e2d99f4eb007fdc60e5e0ee609cda64373fdb899b40ddd64",
+        "snapshot": {
+          "properties": {
+            "id": "https://sun9-2.userapi.com/impg/zVrtvw_y0c1t2VTX7qGJ_veMo5d7Iw9Lr8AvoA/y8OMjchOOdk.jpg?size=604x342&quality=96&sign=0072bfd679b62cc89a6d0e9a184e9e55&type=album",
+            "xid": null,
+            "name": null,
+            "dist": null,
+            "rate": null,
+            "osm": null,
+            "wikidata": null,
+            "kinds": null,
+            "subkind": null,
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": null,
+            "Картинка": null
+          },
+          "geometry": null
+        },
+        "sourceId": "https://sun9-2.userapi.com/impg/zVrtvw_y0c1t2VTX7qGJ_veMo5d7Iw9Lr8AvoA/y8OMjchOOdk.jpg?size=604x342&quality=96&sign=0072bfd679b62cc89a6d0e9a184e9e55&type=album"
+      }
+    ]
+  },
+  {
+    "kind": "merged_duplicate",
+    "status": "resolved",
+    "reason": "Две исходные записи одного дельфинария объединены: точное совпадение названия и координат, подтверждение OSM/XID в hostdolp. Это не дедупликация только по имени.",
+    "evidence": {
+      "title": "Дельфинарий",
+      "anchor": [
+        52.2990189,
+        55.6747589
+      ],
+      "osm": "way/86693782",
+      "xid": "W86693782"
+    },
+    "provenance": [
+      {
+        "source": "geo/interestingplaces.geojson",
+        "featureIndex": 99,
+        "snapshotHash": "7e4c91544eb2ce86140eb3e4b53f5955c871ccbf0ed406317a36fca777121970",
+        "snapshot": {
+          "properties": {
+            "name": "Дельфинарий",
+            "Картинка": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Прыжок_через_кольцо.jpg",
+            "kinds": "aquariums, urban_environment, gardens_and_parks, cultural, museums, interesting_places, zoos, amusements, amusement_parks",
+            "main_kind": "aquariums",
+            "group": null,
+            "idi": null,
+            "icon": null,
+            "Описание": "Это филиал Анапского дельфинария и единственный стационарный дельфинарий в Поволжье. \n\nИстория и деятельность:\nДельфинарий открыт в 2006 году на базе прыжковой ванны бассейна «Дельфин». \n\nОсновной вид деятельности — организация и проведение культурно-развлекательных мероприятий с участием морских млекопитающих. \nru.wikipedia.org*\nКроме представлений, в дельфинарии проходят экскурсии и образовательные занятия для школьников, детские дни рождения, свадебные фотосессии, плавание и дайвинг с дельфинами под руководством опытных тренеров. \n\nЖивотные и тренеры:\nВ дельфинарии живут и выступают семь дельфинов — Инга, Зоя, Рэм, Ирбис, малыши Норд, Нюша и Искра, а также морские котики Элио и Элина, Ванесса, а также малыш Веснушка. \n\nС животными работают четыре тренера. Они проводят ежедневные тренировки с животными, а также кормят их и ухаживают за ними."
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.2990189,
+              55.6747589
+            ]
+          }
+        }
+      },
+      {
+        "source": "geo/hostdolp.geojson",
+        "featureIndex": 41,
+        "snapshotHash": "50062073c6f66d748bb809696b8340033e9b76ff7303969c55e3c7178c2a6cd3",
+        "snapshot": {
+          "properties": {
+            "id": "11478287",
+            "xid": "W86693782",
+            "name": "Дельфинарий",
+            "dist": 8907.01766367,
+            "rate": 2,
+            "osm": "way/86693782",
+            "wikidata": "Q4311179",
+            "kinds": "aquariums,urban_environment,gardens_and_parks,cultural,museums,interesting_places,zoos,amusements,amusement_parks",
+            "subkind": "dolphin",
+            "group": null,
+            "idi": null,
+            "icon": "Дельфинарий Набережные Челны — это место, где взрослых и детей ждет неподдельный восторг и буря эмоций от общения с дельфинами.\n\nДля вас мы подготовили яркие шоу-программы.",
+            "Описание": "Дельфинарий Набережные Челны — это место, где взрослых и детей ждет неподдельный восторг и буря эмоций от общения с дельфинами.\n\nДля вас мы подготовили яркие шоу-программы.",
+            "Картинка": "https://media-cdn.tripadvisor.com/media/photo-s/03/99/51/48/caption.jpg"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              52.2990189,
+              55.6747589
+            ]
+          }
+        },
+        "sourceId": "11478287",
+        "osm": "way/86693782",
+        "xid": "W86693782"
+      }
+    ],
+    "decision": "Объединены оба описания и изображения; сохранены обе исходные записи.",
+    "canonicalId": "place-osm-way-86693782"
+  }
+]
